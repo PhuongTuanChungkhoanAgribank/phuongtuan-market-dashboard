@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T13:22:03.896223+07:00",
+  "updated_at": "2026-11-30T13:52:20.901001+07:00",
   "update_frequency": "weekly",
   "funds": [
     {
@@ -8,8 +8,8 @@
       "manager": "Dragon Capital",
       "url": "https://dautu.dragoncapital.com.vn/dcds",
       "source_url": "https://dautu.dragoncapital.com.vn/dcds",
-      "fetched_at": "2026-11-23T13:21:58.823460+07:00",
-      "updated_at": "2026-11-23T13:21:58.823460+07:00",
+      "fetched_at": "2026-11-30T13:52:16.179530+07:00",
+      "updated_at": "2026-11-30T13:52:16.179530+07:00",
       "holdings": [
         {
           "ticker": "CCQ",
@@ -24,7 +24,7 @@
         {
           "ticker": "UTM",
           "weight_pct": "",
-          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); [{\"0\":1,\"1\":125},[\"Map\",2,3,33,34,46,47],\"{\\\"from\\\":\\\"828c5687-ec7c-42f6-b273-ec371d61a276\\\",\\\"limit\\\":{\\\"ty"
+          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); [{\"0\":1,\"1\":125},[\"Map\",2,3,16,17,46,47],\"{\\\"from\\\":\\\"1829223d-3299-49bb-aab8-2a8311a665d1\\\",\\\"limit\\\":{\\\"ty"
         }
       ],
       "note": "Danh mục/tỷ trọng lấy theo trang công bố của quỹ; cập nhật theo tuần, ngày dữ liệu phụ thuộc kỳ công bố của từng quỹ."
@@ -35,8 +35,8 @@
       "manager": "Dragon Capital",
       "url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
       "source_url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
-      "fetched_at": "2026-11-23T13:21:59.691625+07:00",
-      "updated_at": "2026-11-23T13:21:59.691625+07:00",
+      "fetched_at": "2026-11-30T13:52:16.916244+07:00",
+      "updated_at": "2026-11-30T13:52:16.916244+07:00",
       "holdings": [
         {
           "ticker": "UTF",
@@ -67,8 +67,8 @@
       "manager": "PYN Fund Management",
       "url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
       "source_url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
-      "fetched_at": "2026-11-23T13:22:00.011021+07:00",
-      "updated_at": "2026-11-23T13:22:00.011021+07:00",
+      "fetched_at": "2026-11-30T13:52:17.281555+07:00",
+      "updated_at": "2026-11-30T13:52:17.281555+07:00",
       "holdings": [
         {
           "ticker": "HPG",
@@ -134,8 +134,8 @@
       "manager": "VinaCapital",
       "url": "https://vof.vinacapital.com/portfolio/holdings/",
       "source_url": "https://vof.vinacapital.com/portfolio/holdings/",
-      "fetched_at": "2026-11-23T13:22:03.895241+07:00",
-      "updated_at": "2026-11-23T13:22:03.895241+07:00",
+      "fetched_at": "2026-11-30T13:52:20.900320+07:00",
+      "updated_at": "2026-11-30T13:52:20.900320+07:00",
       "holdings": [
         {
           "ticker": "SVN",
