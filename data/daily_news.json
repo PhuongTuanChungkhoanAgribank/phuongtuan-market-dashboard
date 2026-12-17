@@ -1,8 +1,40 @@
 {
-  "updated_at": "18/12/2026 01:42",
+  "updated_at": "18/12/2026 05:34",
   "timezone": "Asia/Ho_Chi_Minh",
   "date": "2026-12-18",
   "cards": [
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Mỹ",
+      "region": "Mỹ",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Đòn chống đỡ của Iran trước gọng kìm phong tỏa từ Mỹ",
+      "summary_vi": "Iran cân nhắc nhiều cách phá vòng phong tỏa của Mỹ, từ đối đầu trên biển đến mở rộng các tuyến vận chuyển thay thế, song đều tiềm ẩn nguy cơ leo thang.",
+      "source": "VnExpress",
+      "source_url": "https://vnexpress.net/don-chong-do-cua-iran-truoc-gong-kim-phong-toa-tu-my-5157039.html",
+      "published_at": "2026-12-17T22:00:00+00:00",
+      "published_date_vn": "2026-12-18",
+      "published_time_vn": "05:00",
+      "importance": 3
+    },
+    {
+      "category": "THÔNG BÁO",
+      "tag": "CƠ QUAN QUẢN LÝ",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Báo cáo Kinh tế Vĩ mô và Thị trường Tài chính: Tháng 12/2026",
+      "summary_vi": "Báo cáo Kinh tế Vĩ mô và Thị trường Tài chính: Tháng 12/2026 VietstockFinance",
+      "source": "VietstockFinance",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVRjNFdnam5SSmV4ZU5XTXZFUW5KaDcyY0dkSi1QZzJMUzVydDRMYzU0R3VxaUdDdTZyZ0dnMTlYWkNiZDBuQmpIcDVaeG9nM3c3SG9yZERtYmJMWk0xbzRMdXBaWVRUZGQ3M2pfdWhBMk4wMVpHbXFyTkxPMm1uRkgwazQ5ZmFpX1NnbExnNmtDbFFSRXgyVmlCS0VJM1Z2V0VHblRMUG9DRW5yTkhSSUVUS2dTZw?oc=5",
+      "published_at": "2026-12-17T20:13:13+00:00",
+      "published_date_vn": "2026-12-18",
+      "published_time_vn": "03:13",
+      "importance": 3
+    },
     {
       "category": "TRONG NƯỚC",
       "tag": "",
