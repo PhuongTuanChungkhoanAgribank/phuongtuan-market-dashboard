@@ -1,8 +1,40 @@
 {
-  "updated_at": "19/12/2026 01:48",
+  "updated_at": "19/12/2026 05:29",
   "timezone": "Asia/Ho_Chi_Minh",
   "date": "2026-12-19",
   "cards": [
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Nợ xấu của các công ty tài chính tăng 14,9% trong nửa đầu năm 2026",
+      "summary_vi": "Dữ liệu tổng hợp từ 16 công ty tài chính trên thị trường của FiinRatings cho thấy chỉ trong nửa đầu năm 2026, dư nợ xấu tăng 14,9%, vượt tốc độ tăng trưởng cho vay (9,6%), trong khi bộ đệm thanh khoản của ngành có dấu hiệu thu hẹp.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
+      "published_at": "2026-12-18T22:04:00+00:00",
+      "published_date_vn": "2026-12-19",
+      "published_time_vn": "05:04",
+      "importance": 2
+    },
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Mỹ",
+      "region": "Mỹ",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Cuộc đấu giữa ông Trump và quốc hội Mỹ về đạo luật Epstein",
+      "summary_vi": "Ông Trump bất ngờ phủ quyết đạo luật công bố thêm hồ sơ Epstein vào phút chót, nhưng vấp phải sự phản kháng hiếm thấy từ lưỡng viện Mỹ.",
+      "source": "VnExpress",
+      "source_url": "https://vnexpress.net/cuoc-dau-giua-ong-trump-va-quoc-hoi-my-ve-dao-luat-epstein-5157423.html",
+      "published_at": "2026-12-18T22:00:00+00:00",
+      "published_date_vn": "2026-12-19",
+      "published_time_vn": "05:00",
+      "importance": 2
+    },
     {
       "category": "TRONG NƯỚC",
       "tag": "",
