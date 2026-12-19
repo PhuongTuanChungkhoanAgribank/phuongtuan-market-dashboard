@@ -4,6 +4,22 @@
   "cards": [
     {
       "category": "THẾ GIỚI",
+      "tag": "Toàn cầu",
+      "region": "Toàn cầu",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Thượng viện 'quý tộc trọn đời' mà Thủ tướng Anh muốn xóa bỏ",
+      "summary_vi": "Thủ tướng Burnham muốn xóa bỏ Thượng viện Anh, cơ quan có lịch sử 700 năm với cơ chế bổ nhiệm \"quý tộc trọn đời\" nhiều tranh cãi.",
+      "source": "VnExpress",
+      "source_url": "https://vnexpress.net/thuong-vien-quy-toc-tron-doi-ma-thu-tuong-anh-muon-xoa-bo-5157807.html",
+      "published_at": "2026-12-19T22:00:00+00:00",
+      "published_date_vn": "2026-12-20",
+      "published_time_vn": "05:00",
+      "importance": 2
+    },
+    {
+      "category": "THẾ GIỚI",
       "tag": "Đông Âu",
       "region": "Đông Âu",
       "ticker": "",
