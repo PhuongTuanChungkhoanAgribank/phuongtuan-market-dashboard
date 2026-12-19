@@ -1,8 +1,40 @@
 {
-  "updated_at": "20/12/2026 00:35",
+  "updated_at": "20/12/2026 03:29",
   "timezone": "Asia/Ho_Chi_Minh",
   "date": "2026-12-20",
   "cards": [
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Đông Âu",
+      "region": "Đông Âu",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Đòn tập kích khiến Ukraine mất hàng nghìn quả bom, tên lửa",
+      "summary_vi": "Ngoài thiệt hại lớn về người, Ukraine còn mất hàng nghìn tên lửa và bom trong vụ UAV Nga đánh trúng kho vũ khí ở ngoại ô Kiev hồi tháng 8.",
+      "source": "VnExpress",
+      "source_url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html",
+      "published_at": "2026-12-19T18:00:00+00:00",
+      "published_date_vn": "2026-12-20",
+      "published_time_vn": "01:00",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Cảnh giác thủ đoạn lợi dụng các khóa học làm giàu, tư vấn đầu tư để lừa đảo chiếm đoạt tài sản",
+      "summary_vi": "Lợi dụng nhu cầu học hỏi, khởi nghiệp, cải thiện thu nhập và gia tăng tài sản của một bộ phận người dân, các đối tượng đã núp bóng chuyên gia, doanh nhân thành đạt, nhà đầu tư có kinh nghiệm để tạo dựng lòng tin, thu tiền học phí, lôi kéo góp vốn hoặc tham gia các mô hình đầu tư thiếu minh bạch, tiềm ẩn nguy cơ bị chiếm đoạt tài sản.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/canh-giac-thu-doan-loi-dung-cac-khoa-hoc-lam-giau-tu-van-dau-tu-de-lua-dao-chiem-doat-tai-san-188261219085517473.chn",
+      "published_at": "2026-12-19T17:54:00+00:00",
+      "published_date_vn": "2026-12-20",
+      "published_time_vn": "00:54",
+      "importance": 2
+    },
     {
       "category": "DOANH NGHIỆP",
       "tag": "",
