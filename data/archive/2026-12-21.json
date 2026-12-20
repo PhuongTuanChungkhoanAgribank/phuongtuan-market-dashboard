@@ -3,6 +3,40 @@
   "timezone": "Asia/Ho_Chi_Minh",
   "cards": [
     {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "SHB",
+      "tickers": [
+        "SHB"
+      ],
+      "exchange": "",
+      "headline_vi": "Tài khoản thanh toán, sổ tiết kiệm bao nhiêu tiền thì được vào phòng chờ sân bay Vietcombank, Techcombank, VPBank, SHB?",
+      "summary_vi": "Một chỗ ngồi yên tĩnh, đồ ăn nhẹ, đồ uống, wifi và góc làm việc trong lúc chờ lên máy bay là những tiện ích mà phòng chờ sân bay của ngân hàng dành cho khách hàng ưu tiên và chủ thẻ hạng cao.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/tai-khoan-thanh-toan-so-tiet-kiem-bao-nhieu-tien-thi-duoc-vao-phong-cho-san-bay-vietcombank-techcombank-vpbank-shb-188261220221737686.chn",
+      "published_at": "2026-12-20T20:15:00+00:00",
+      "published_date_vn": "2026-12-21",
+      "published_time_vn": "03:15",
+      "importance": 2
+    },
+    {
+      "category": "TRONG NƯỚC",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Giá vàng miếng, vàng nhẫn trơn ngày 21/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "summary_vi": "Trước đó, kết phiên 20/12, giá bán vàng miếng phổ biến ở mức 135,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến ở mức 133,5 – 134,5 triệu đồng/lượng.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-21-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-18826122022554557.chn",
+      "published_at": "2026-12-20T20:05:00+00:00",
+      "published_date_vn": "2026-12-21",
+      "published_time_vn": "03:05",
+      "importance": 2
+    },
+    {
       "category": "THẾ GIỚI",
       "tag": "Mỹ",
       "region": "Mỹ",
