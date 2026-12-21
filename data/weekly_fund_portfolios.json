@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:59:44.270911+07:00",
+  "updated_at": "2026-12-21T11:33:51.326295+07:00",
   "update_frequency": "weekly",
   "funds": [
     {
@@ -8,13 +8,63 @@
       "manager": "Dragon Capital",
       "url": "https://dautu.dragoncapital.com.vn/dcds",
       "source_url": "https://dautu.dragoncapital.com.vn/dcds",
-      "fetched_at": "2026-12-14T19:59:38.814493+07:00",
-      "updated_at": "2026-12-14T19:59:38.814493+07:00",
+      "fetched_at": "2026-12-21T11:33:46.903694+07:00",
+      "updated_at": "2026-12-21T11:33:46.903694+07:00",
       "holdings": [
         {
+          "ticker": "VIC",
+          "weight_pct": "",
+          "raw": "VIC, BID, MWG, TCB vÃ HDB.\"}}]}]} QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC DCDS DCDS DCDS Quá»¹ cá» phiáº¿u quá»c dÃ¢n vá»i hÆ¡n hai tháº­p ká»· Äá»n"
+        },
+        {
+          "ticker": "BID",
+          "weight_pct": "",
+          "raw": "BID, MWG, TCB vÃ HDB.\"}}]}]} QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC DCDS DCDS DCDS Quá»¹ cá» phiáº¿u quá»c dÃ¢n vá»i hÆ¡n hai tháº­p ká»· Äá»ng hÃ "
+        },
+        {
+          "ticker": "MWG",
+          "weight_pct": "",
+          "raw": "MWG, TCB vÃ HDB.\"}}]}]} QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC DCDS DCDS DCDS Quá»¹ cá» phiáº¿u quá»c dÃ¢n vá»i hÆ¡n hai tháº­p ká»· Äá»ng hÃ nh cÃ"
+        },
+        {
+          "ticker": "TCB",
+          "weight_pct": "",
+          "raw": "TCB vÃ HDB.\"}}]}]} QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC DCDS DCDS DCDS Quá»¹ cá» phiáº¿u quá»c dÃ¢n vá»i hÆ¡n hai tháº­p ká»· Äá»ng hÃ nh cÃ¹ng n"
+        },
+        {
+          "ticker": "HDB",
+          "weight_pct": "",
+          "raw": "HDB.\"}}]}]} QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC QUá»¸ Äáº¦U TÆ¯ CHá»¨NG KHOÃN NÄNG Äá»NG DC DCDS DCDS DCDS Quá»¹ cá» phiáº¿u quá»c dÃ¢n vá»i hÆ¡n hai tháº­p ká»· Äá»ng hÃ nh cÃ¹ng nhÃ Äáº"
+        },
+        {
           "ticker": "CCQ",
-          "weight_pct": "00",
-          "raw": "CCQ Kiáº¿n thá»©c Tin tá»©c CÃ´ng cá»¥ Nháº­n tÆ° váº¥n Äáº§u tÆ° .dcgh{ --ink:#0E2C25; --forest:#173F35; --jade:#00BF6F; --mist:#EDEBE5; --brass:#C08F4F; --line:#E7EBE9; --slate:#5B6B66; --ease:cubic-bezier(.22,.61,.36,1); width:100%; box-sizing:border-box; "
+          "weight_pct": "30.1",
+          "raw": "CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Lá»ch sá»­ NAV Danh má»¥c Danh má»¥c táº¡i ngÃ y 30/11/2026, tÃ­nh theo % NAV cá»§a quá»¹. PhÃ¢n bá» theo ngÃ nh NgÃ¢n hÃ ng 30,1 % Äa ngÃ nh 13,3 % BÃ¡n láº» 10,4 % BÄS Khu dÃ¢n cÆ° 9,1 % Tiá»n"
+        },
+        {
+          "ticker": "HPG",
+          "weight_pct": "4.2",
+          "raw": "HPG Kim loáº¡i 4,2 % VHM BÄS Khu dÃ¢n cÆ° 3,9 % VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nhá"
+        },
+        {
+          "ticker": "VHM",
+          "weight_pct": "3.9",
+          "raw": "VHM BÄS Khu dÃ¢n cÆ° 3,9 % VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ"
+        },
+        {
+          "ticker": "VPB",
+          "weight_pct": "3.7",
+          "raw": "VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 T"
+        },
+        {
+          "ticker": "CTG",
+          "weight_pct": "3.7",
+          "raw": "CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Thay Äá»i NAV/CCQ tro"
+        },
+        {
+          "ticker": "GMD",
+          "weight_pct": "2.5",
+          "raw": "GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Thay Äá»i NAV/CCQ trong 5 nÄm + 11,4% 17/1"
         },
         {
           "ticker": "DCA",
@@ -24,7 +74,7 @@
         {
           "ticker": "UTM",
           "weight_pct": "",
-          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); [{\"0\":1,\"1\":125},[\"Map\",2,3,33,34,46,47],\"{\\\"from\\\":\\\"5d02a863-c545-4014-93e3-9a32b8f04c6a\\\",\\\"limit\\\":{\\\"ty"
+          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); [{\"0\":1,\"1\":31,\"2\":47},[\"Map\",2,3,12,13],\"{\\\"from\\\":\\\"2d7a35b6-8470-4a96-93e3-37efef1fbe17\\\",\\\"limit\\\":{\\\"ty"
         }
       ],
       "note": "Danh mục/tỷ trọng lấy theo trang công bố của quỹ; cập nhật theo tuần, ngày dữ liệu phụ thuộc kỳ công bố của từng quỹ."
@@ -35,8 +85,8 @@
       "manager": "Dragon Capital",
       "url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
       "source_url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
-      "fetched_at": "2026-12-14T19:59:39.731729+07:00",
-      "updated_at": "2026-12-14T19:59:39.731729+07:00",
+      "fetched_at": "2026-12-21T11:33:47.683891+07:00",
+      "updated_at": "2026-12-21T11:33:47.683891+07:00",
       "holdings": [
         {
           "ticker": "UTF",
@@ -67,8 +117,8 @@
       "manager": "PYN Fund Management",
       "url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
       "source_url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
-      "fetched_at": "2026-12-14T19:59:40.036109+07:00",
-      "updated_at": "2026-12-14T19:59:40.036109+07:00",
+      "fetched_at": "2026-12-21T11:33:48.033345+07:00",
+      "updated_at": "2026-12-21T11:33:48.033345+07:00",
       "holdings": [
         {
           "ticker": "HPG",
@@ -113,17 +163,17 @@
         {
           "ticker": "ACV",
           "weight_pct": "4.1",
-          "raw": "ACV – Airports of Vietnam Portfolio weight 4.1% ACV manages eight international and thirteen domestic airports in Vietnam. In the balance sheet, there is a huge valuation difference, because the investments made by the company are still at the acquisition pric"
+          "raw": "ACV – Airports of Vietnam Portfolio weight 4.1% ACV manages ten international and eleven domestic airports in Vietnam. In the balance sheet, there is a huge valuation difference, because the investments made by the company are still at the acquisition prices. "
+        },
+        {
+          "ticker": "TCX",
+          "weight_pct": "3.4",
+          "raw": "TCX - Techcom Securities Portfolio weight 3.4% TCX is Vietnam’s largest broker by market cap and total equity, and the most profitable for 6 consecutive years. Backed by Techcombank, TCX pioneered the WealthTech model – digitally integrating investment service"
         },
         {
           "ticker": "HDG",
           "weight_pct": "3.1",
           "raw": "HDG - Hado Group Portfolio weight 3.1% HDG is a prominent real estate developer in Hanoi and HCMC, and a notable renewable energy player in Vietnam. HDG owns and operates 462 MW capacity, including 314 MW hydropower, 50 MW wind, and 98 MWp solar. HDG managed t"
-        },
-        {
-          "ticker": "NSE",
-          "weight_pct": "",
-          "raw": "NSE is a commission-free online broker led by a tech-savvy management team. Thanks to advanced product offerings, it has seen significant growth since its inception. Currently, one out of every three new brokerage accounts opened in Vietnam is with DNSE. Their"
         }
       ],
       "note": "Danh mục/tỷ trọng lấy theo trang công bố của quỹ; cập nhật theo tuần, ngày dữ liệu phụ thuộc kỳ công bố của từng quỹ."
@@ -134,8 +184,8 @@
       "manager": "VinaCapital",
       "url": "https://vof.vinacapital.com/portfolio/holdings/",
       "source_url": "https://vof.vinacapital.com/portfolio/holdings/",
-      "fetched_at": "2026-12-14T19:59:44.270005+07:00",
-      "updated_at": "2026-12-14T19:59:44.270005+07:00",
+      "fetched_at": "2026-12-21T11:33:51.325413+07:00",
+      "updated_at": "2026-12-21T11:33:51.325413+07:00",
       "holdings": [
         {
           "ticker": "SVN",
@@ -154,38 +204,38 @@
         },
         {
           "ticker": "VHM",
-          "weight_pct": "7.6",
-          "raw": "VHM Vinhomes With disciplined execution and land bank quality, well-placed to capitalise on urban housing shortage and growth in middle-income demand Real Estate NAV: 7.6% 3. KDC KIDO Group Leading manufacturer of confectioneries and cooking oils Consumer Stap"
-        },
-        {
-          "ticker": "KDC",
-          "weight_pct": "6.0",
-          "raw": "KDC KIDO Group Leading manufacturer of confectioneries and cooking oils Consumer Staples NAV: 6.0% 4. MBB MB Bank Strong retail and corporate franchises with leading digital platform, provides leverage to expanding credit and financial services demand Financia"
-        },
-        {
-          "ticker": "MBB",
-          "weight_pct": "6.0",
-          "raw": "MBB MB Bank Strong retail and corporate franchises with leading digital platform, provides leverage to expanding credit and financial services demand Financials NAV: 6.0% 5. VIC Vingroup With strong track record of large mega projects execution, is positioned "
-        },
-        {
-          "ticker": "VIC",
-          "weight_pct": "5.6",
-          "raw": "VIC Vingroup With strong track record of large mega projects execution, is positioned to capitalise on the Vietnamese government push for development of infrastructure and TOD. Real Estate NAV: 5.6% 6. HPG Hoa Phat Group Dominant market share in construction s"
-        },
-        {
-          "ticker": "TOD",
-          "weight_pct": "5.6",
-          "raw": "TOD. Real Estate NAV: 5.6% 6. HPG Hoa Phat Group Dominant market share in construction steel and integrated model drive strong cash flow with upside from infrastructure spending and real estate recovery Materials NAV: 5.2% 7. KDH Khang Dien House Combines a pr"
-        },
-        {
-          "ticker": "HPG",
-          "weight_pct": "5.2",
-          "raw": "HPG Hoa Phat Group Dominant market share in construction steel and integrated model drive strong cash flow with upside from infrastructure spending and real estate recovery Materials NAV: 5.2% 7. KDH Khang Dien House Combines a premium urban land bank, discipl"
+          "weight_pct": "7.4",
+          "raw": "VHM Vinhomes With disciplined execution and land bank quality, well-placed to capitalise on urban housing shortage and growth in middle-income demand Real Estate NAV: 7.4% 3. KDH Khang Dien House Combines a premium urban land bank, disciplined balance sheet, a"
         },
         {
           "ticker": "KDH",
-          "weight_pct": "5.1",
-          "raw": "KDH Khang Dien House Combines a premium urban land bank, disciplined balance sheet, and proven delivery capability, supporting resilient long-term returns Real Estate NAV: 5.1% 8. Private Thu Cuc Hospital Leading private hospital in Hanoi, specialising in outp"
+          "weight_pct": "7.2",
+          "raw": "KDH Khang Dien House Combines a premium urban land bank, disciplined balance sheet, and proven delivery capability, supporting resilient long-term returns Real Estate NAV: 7.2% 4. MBB MB Bank Strong retail and corporate franchises with leading digital platform"
+        },
+        {
+          "ticker": "MBB",
+          "weight_pct": "5.9",
+          "raw": "MBB MB Bank Strong retail and corporate franchises with leading digital platform, provides leverage to expanding credit and financial services demand Financials NAV: 5.9% 5. KDC KIDO Group Leading manufacturer of confectioneries and cooking oils Consumer Stapl"
+        },
+        {
+          "ticker": "KDC",
+          "weight_pct": "5.4",
+          "raw": "KDC KIDO Group Leading manufacturer of confectioneries and cooking oils Consumer Staples NAV: 5.4% 6. HPG Hoa Phat Group Dominant market share in construction steel and integrated model drive strong cash flow with upside from infrastructure spending and real e"
+        },
+        {
+          "ticker": "HPG",
+          "weight_pct": "5.3",
+          "raw": "HPG Hoa Phat Group Dominant market share in construction steel and integrated model drive strong cash flow with upside from infrastructure spending and real estate recovery Materials NAV: 5.3% 7. Private Thu Cuc Hospital Leading private hospital in Hanoi, spec"
+        },
+        {
+          "ticker": "VIC",
+          "weight_pct": "4.9",
+          "raw": "VIC Vingroup With strong track record of large mega projects execution, is positioned to capitalise on the Vietnamese government push for development of infrastructure and TOD. Real Estate NAV: 4.9% 9. GMD Gemadept Leading port and logistics operator with majo"
+        },
+        {
+          "ticker": "TOD",
+          "weight_pct": "4.9",
+          "raw": "TOD. Real Estate NAV: 4.9% 9. GMD Gemadept Leading port and logistics operator with major infrastructure expansions to significantly boost container throughput capacity and capture increasing trade flow with Vietnam Industrials NAV: 4.9% 10. ACB Asia Commercia"
         },
         {
           "ticker": "GMD",
@@ -194,13 +244,13 @@
         },
         {
           "ticker": "ACB",
-          "weight_pct": "4.6",
-          "raw": "ACB Asia Commercial Bank Bank with strong asset quality and franchise strength is positioned to capture SME-led credit growth amid focus on private sector Financials NAV: 4.6% sector allocation As of 31 October 2026 (function($) { 'use strict'; $(document).rea"
+          "weight_pct": "4.5",
+          "raw": "ACB Asia Commercial Bank Bank with strong asset quality and franchise strength is positioned to capture SME-led credit growth amid focus on private sector Financials NAV: 4.5% sector allocation As of 30 November 2026 (function($) { 'use strict'; $(document).re"
         },
         {
           "ticker": "SME",
-          "weight_pct": "4.6",
-          "raw": "SME-led credit growth amid focus on private sector Financials NAV: 4.6% sector allocation As of 31 October 2026 (function($) { 'use strict'; $(document).ready(function() { if (window.graphinaDonutChart && typeof window.graphinaDonutChart.observeChartElement =="
+          "weight_pct": "4.5",
+          "raw": "SME-led credit growth amid focus on private sector Financials NAV: 4.5% sector allocation As of 30 November 2026 (function($) { 'use strict'; $(document).ready(function() { if (window.graphinaDonutChart && typeof window.graphinaDonutChart.observeChartElement ="
         },
         {
           "ticker": "FAQ",
