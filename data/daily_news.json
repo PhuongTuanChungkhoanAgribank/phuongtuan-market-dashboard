@@ -1,8 +1,93 @@
 {
-  "updated_at": "23/12/2026 02:10",
+  "updated_at": "23/12/2026 06:53",
   "timezone": "Asia/Ho_Chi_Minh",
   "date": "2026-12-23",
   "cards": [
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Trung Quốc",
+      "region": "Trung Quốc",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Mua xe điện Trung Quốc giá rẻ ở Hàn Quốc, màn hình thiếu bản đồ quen dùng, tự cài thêm thì nhận email của hãng: có thể mất bảo hành",
+      "summary_vi": "Bán 21.731 xe giá rẻ ở Hàn Quốc trong 10 tháng, một hãng xe điện Trung Quốc lại gửi email cảnh báo bảo hành về ứng dụng ngoài.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/mua-xe-dien-trung-quoc-gia-re-o-han-quoc-man-hinh-thieu-ban-do-quen-dung-tu-cai-them-thi-nhan-email-cua-hang-co-the-mat-bao-hanh-188261222215107367.chn",
+      "published_at": "2026-12-22T23:22:00+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "06:22",
+      "importance": 3
+    },
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Mỹ",
+      "region": "Mỹ",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Nghe podcasts | Điểm tin 6h: Lương IT giảm ở cấp quản lý | SpaceX lần đầu bắt thành công cả hai tầng tên lửa Starship",
+      "summary_vi": "Nghe podcasts | Điểm tin 6h: Lương IT giảm ở cấp quản lý | SpaceX lần đầu bắt thành công cả hai tầng tên lửa Starship VnExpress",
+      "source": "VnExpress",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHZuVWw1SEdZTEE3TjZtZjlFcXNCQWl0aEg5ZndRVzBKQ1VoVmp6N1VpRWJIX2xQcHJGZFVwLXNseEJyUjV5aGhWNDZKS3ZXS1V6LW1DQ1lXdzN1MkJKbldoTldMNzViUHRtUTl5Wk1PYUlCLW43QjhBZDhBUU1JSlljaFJtNlFIcHBWNnRZanQtc01LU2tJbklxd0ZCQjNVRFVvVFhFSEhPN25QRHlWVHNTT281a09ET081Z1Q1Z3hHVFg4NWdWWGhtbzhrZw?oc=5",
+      "published_at": "2026-12-22T23:07:00+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "06:07",
+      "importance": 2
+    },
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Đông Âu",
+      "region": "Đông Âu",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Cục diện chiến sự Nga",
+      "summary_vi": "Sau 5 năm giao tranh, Nga",
+      "source": "VnExpress",
+      "source_url": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html",
+      "published_at": "2026-12-22T22:00:00+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "05:00",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "HDB",
+      "tickers": [
+        "HDB",
+        "PHS"
+      ],
+      "exchange": "HOSE",
+      "headline_vi": "Chứng quyền HDB.02.PHS.C.EU.Cash.12M HOSE: CHDB2603",
+      "summary_vi": "Chứng quyền HDB.02.PHS.C.EU.Cash.12M HOSE: CHDB2603 VietstockFinance",
+      "source": "VietstockFinance",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcENaN1A4ek5sa2Rzb2xDNW5iQXlBZVRsZ1JWSVQtV1poTHk4ZjBpR0syOVdnZUV2d19feWs0R1Bydkdna2xvSnhweGlLZkRCV1NkY1BSNHBzeWNrQkowZm1Wc1JZWk9YYmx1d2dZTnJjTXgtcFRtcHg5V1RDQkFTVWJn?oc=5",
+      "published_at": "2026-12-22T18:42:32+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "01:42",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "TPB",
+      "tickers": [
+        "TPB"
+      ],
+      "exchange": "HOSE",
+      "headline_vi": "Chứng quyền TPB/VIETCAP/M/Au/T/A4 HOSE: CTPB2511",
+      "summary_vi": "Chứng quyền TPB/VIETCAP/M/Au/T/A4 HOSE: CTPB2511 VietstockFinance",
+      "source": "VietstockFinance",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdjNYSWZJS2s0bUdhb25mQ05BR2NyWDNZRk9uRzFDajJPUFZ6V0FqTnFSQ0gzNTRnZncyLWxUVXhSYVczenJtaG1pMENQQ0loaEh4XzdNVDNONk5yelJLWTdnX0YxQnVqUEZqY055UDJXaTRwSHAzcFhaMTNmMzlDbFlhVWgtMjV1MWl6X0Rqd3JGQQ?oc=5",
+      "published_at": "2026-12-22T18:41:23+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "01:41",
+      "importance": 2
+    },
     {
       "category": "TRONG NƯỚC",
       "tag": "",
@@ -18,6 +103,22 @@
       "published_date_vn": "2026-12-23",
       "published_time_vn": "01:30",
       "importance": 3
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Thỏa thuận thuế quan với Hoa Kỳ: Minh bạch nguồn gốc, tự chủ sản xuất",
+      "summary_vi": "Thỏa thuận thuế quan với Hoa Kỳ: Minh bạch nguồn gốc, tự chủ sản xuất VnEconomy",
+      "source": "VnEconomy",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlpCVXNCZW9CdmhlWlczQlhmT2pwNGRlVXVyYnRKTzEwZC1odHpxU0xyeDFmdjloQjMtVU5DRHJWQnJ2dlNoTkl5U2R3Mmc4THltemJtazROY0NPNmhsM3U4TWpXWV8xZVQ2eFQtdDdPdGtPcFRuLWlfemZGelFjaTk1dTlRaG96WGVQV05YdkNMQnU0WEtV?oc=5",
+      "published_at": "2026-12-22T18:03:17+00:00",
+      "published_date_vn": "2026-12-23",
+      "published_time_vn": "01:03",
+      "importance": 2
     },
     {
       "category": "DOANH NGHIỆP",
