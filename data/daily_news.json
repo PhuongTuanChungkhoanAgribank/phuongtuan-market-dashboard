@@ -1,8 +1,26 @@
 {
-  "updated_at": "27/12/2026 02:03",
+  "updated_at": "27/12/2026 05:44",
   "timezone": "Asia/Ho_Chi_Minh",
   "date": "2026-12-27",
   "cards": [
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "ACB",
+      "tickers": [
+        "ACB"
+      ],
+      "exchange": "",
+      "headline_vi": "Khách hàng Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... chú ý những tính năng này trên ứng dụng để bảo vệ tiền trong tài khoản",
+      "summary_vi": "Các App ngân hàng số nhiều người dùng hiện nay như Vietcombank, VietinBank, BIDV, Agribank, VPBank, Techcombank, ACB,... đều có sẵn các tính năng giúp chủ tài khoản tự khóa thẻ, tự giới hạn số tiền có thể đi ra và được cảnh báo trước khi chuyển tiền cho kẻ gian.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/khach-hang-vietcombank-vietinbank-bidv-agribank-vpbank-techcombank-acb-chu-y-nhung-tinh-nang-nay-tren-ung-dung-de-bao-ve-tien-trong-tai-khoan-188261226235305681.chn",
+      "published_at": "2026-12-26T19:52:00+00:00",
+      "published_date_vn": "2026-12-27",
+      "published_time_vn": "02:52",
+      "importance": 3
+    },
     {
       "category": "TRONG NƯỚC",
       "tag": "",
