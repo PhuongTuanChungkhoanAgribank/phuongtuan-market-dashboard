@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:33:51.326295+07:00",
+  "updated_at": "2026-12-28T12:14:13.632162+07:00",
   "update_frequency": "weekly",
   "funds": [
     {
@@ -8,8 +8,8 @@
       "manager": "Dragon Capital",
       "url": "https://dautu.dragoncapital.com.vn/dcds",
       "source_url": "https://dautu.dragoncapital.com.vn/dcds",
-      "fetched_at": "2026-12-21T11:33:46.903694+07:00",
-      "updated_at": "2026-12-21T11:33:46.903694+07:00",
+      "fetched_at": "2026-12-28T12:14:09.389972+07:00",
+      "updated_at": "2026-12-28T12:14:09.389972+07:00",
       "holdings": [
         {
           "ticker": "VIC",
@@ -39,7 +39,7 @@
         {
           "ticker": "CCQ",
           "weight_pct": "30.1",
-          "raw": "CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Lá»ch sá»­ NAV Danh má»¥c Danh má»¥c táº¡i ngÃ y 30/11/2026, tÃ­nh theo % NAV cá»§a quá»¹. PhÃ¢n bá» theo ngÃ nh NgÃ¢n hÃ ng 30,1 % Äa ngÃ nh 13,3 % BÃ¡n láº» 10,4 % BÄS Khu dÃ¢n cÆ° 9,1 % Tiá»n"
+          "raw": "CCQ má»i nháº¥t 82.535,36 â« NgÃ y Äá»nh giÃ¡ 24/12/2026 Lá»ch sá»­ NAV Danh má»¥c Danh má»¥c táº¡i ngÃ y 30/11/2026, tÃ­nh theo % NAV cá»§a quá»¹. PhÃ¢n bá» theo ngÃ nh NgÃ¢n hÃ ng 30,1 % Äa ngÃ nh 13,3 % BÃ¡n láº» 10,4 % BÄS Khu dÃ¢n cÆ° 9,1 % Tiá»n"
         },
         {
           "ticker": "HPG",
@@ -49,22 +49,22 @@
         {
           "ticker": "VHM",
           "weight_pct": "3.9",
-          "raw": "VHM BÄS Khu dÃ¢n cÆ° 3,9 % VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ"
+          "raw": "VHM BÄS Khu dÃ¢n cÆ° 3,9 % VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 82.535,36 â« NgÃ"
         },
         {
           "ticker": "VPB",
           "weight_pct": "3.7",
-          "raw": "VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 T"
+          "raw": "VPB NgÃ¢n hÃ ng 3,7 % CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 82.535,36 â« NgÃ y Äá»nh giÃ¡ 24/12/2026 T"
         },
         {
           "ticker": "CTG",
           "weight_pct": "3.7",
-          "raw": "CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Thay Äá»i NAV/CCQ tro"
+          "raw": "CTG NgÃ¢n hÃ ng 3,7 % GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 82.535,36 â« NgÃ y Äá»nh giÃ¡ 24/12/2026 Thay Äá»i NAV/CCQ tro"
         },
         {
           "ticker": "GMD",
           "weight_pct": "2.5",
-          "raw": "GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 86.533,31 â« NgÃ y Äá»nh giÃ¡ 17/12/2026 Thay Äá»i NAV/CCQ trong 5 nÄm + 11,4% 17/1"
+          "raw": "GMD Váº­n táº£i 2,5 % Danh má»¥c thay Äá»i theo thá»i gian vÃ khÃ´ng pháº£i lÃ khuyáº¿n nghá» mua bÃ¡n cá» phiáº¿u. 1 nÄm 3 nÄm 5 nÄm 10 nÄm NAV/CCQ má»i nháº¥t 82.535,36 â« NgÃ y Äá»nh giÃ¡ 24/12/2026 Thay Äá»i NAV/CCQ trong 5 nÄm + 6,6% 24/12"
         },
         {
           "ticker": "DCA",
@@ -74,7 +74,7 @@
         {
           "ticker": "UTM",
           "weight_pct": "",
-          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); [{\"0\":1,\"1\":31,\"2\":47},[\"Map\",2,3,12,13],\"{\\\"from\\\":\\\"2d7a35b6-8470-4a96-93e3-37efef1fbe17\\\",\\\"limit\\\":{\\\"ty"
+          "raw": "UTM tags:\",r)}})(window.location.search); typeof document<\"u\"&&(window.process={...window.process,env:{...window.process?.env,NODE_ENV:\"production\"}}); (()=>{function r(){window.__framer_handover=new Promise(e=>{window.__framer_handoverDone=()=>{window.__frame"
         }
       ],
       "note": "Danh mục/tỷ trọng lấy theo trang công bố của quỹ; cập nhật theo tuần, ngày dữ liệu phụ thuộc kỳ công bố của từng quỹ."
@@ -85,8 +85,8 @@
       "manager": "Dragon Capital",
       "url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
       "source_url": "https://www.dragoncapital.com.vn/individual/vi/product/a0eJ2000001X9qOIAS/dcde",
-      "fetched_at": "2026-12-21T11:33:47.683891+07:00",
-      "updated_at": "2026-12-21T11:33:47.683891+07:00",
+      "fetched_at": "2026-12-28T12:14:10.228717+07:00",
+      "updated_at": "2026-12-28T12:14:10.228717+07:00",
       "holdings": [
         {
           "ticker": "UTF",
@@ -117,8 +117,8 @@
       "manager": "PYN Fund Management",
       "url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
       "source_url": "https://www.pyn.fi/en/pyn-elite-fund/portfolio/",
-      "fetched_at": "2026-12-21T11:33:48.033345+07:00",
-      "updated_at": "2026-12-21T11:33:48.033345+07:00",
+      "fetched_at": "2026-12-28T12:14:10.555020+07:00",
+      "updated_at": "2026-12-28T12:14:10.555020+07:00",
       "holdings": [
         {
           "ticker": "HPG",
@@ -184,8 +184,8 @@
       "manager": "VinaCapital",
       "url": "https://vof.vinacapital.com/portfolio/holdings/",
       "source_url": "https://vof.vinacapital.com/portfolio/holdings/",
-      "fetched_at": "2026-12-21T11:33:51.325413+07:00",
-      "updated_at": "2026-12-21T11:33:51.325413+07:00",
+      "fetched_at": "2026-12-28T12:14:13.631280+07:00",
+      "updated_at": "2026-12-28T12:14:13.631280+07:00",
       "holdings": [
         {
           "ticker": "SVN",
