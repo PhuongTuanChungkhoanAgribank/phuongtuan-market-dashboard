@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "cards": [
+    {
+      "category": "THẾ GIỚI",
+      "tag": "Trung Đông",
+      "region": "Trung Đông",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "10 sự kiện - vấn đề kinh tế thế giới nổi bật năm 2026",
+      "summary_vi": "10 sự kiện",
+      "source": "VnEconomy",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVk9WdVRtSU5XbEc2YWNuT3MxWVNHUkZqWEdoTDlXcm5nU1RfZnp2eTl2UjB1c2ptLWVJMG1XMDJnNVFRQnVtR0x5bl9uamhRaUZSajdOdFR0empxVXBkbHNfSFZJTHpjaTVZSmc0Y3VyTTh0dHNaMDJmV3ZVT2tESjF3?oc=5",
+      "published_at": "2027-01-01T17:38:43+00:00",
+      "published_date_vn": "2027-01-02",
+      "published_time_vn": "00:38",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị",
+      "summary_vi": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị CafeF",
+      "source": "CafeF",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZHBCZTMzLWhRY05RZWIzUmpjZFpLQlRTRF9ZQjNOcE1ELS1vMHRnczZ6QWk4Q1AyZmlSYkhpMU5FZ2tuWXRkNC1zMGNNelFWWTRramFhakZ0VzREeXZweElPZ2RVODdqeGlQcUxYbGVEellkbjdQbUpKMl85SjZwWFhxMEZWNEhnYkZyR3g2MXEtT1JZeVg2YThhcG1DV2JPR2locWtTZVJ2U2ViZ2I2b000RFg5Zi04VmpIVlRKRlk3dkx5VHlVMjFHYXR6bnBJSUhwTkYxWGt6QQ?oc=5",
+      "published_at": "2027-01-01T17:04:00+00:00",
+      "published_date_vn": "2027-01-02",
+      "published_time_vn": "00:04",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm",
+      "summary_vi": "Một \"cá mập\" đình đám trên thị trường chứng khoán Việt Nam bị rút ròng hơn 19.000 tỷ đồng trong 3 năm CafeF",
+      "source": "CafeF",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWld0em1uM1R6Y1o4UUk3ZURVVDY4OXdfRjlkUlFoa3lDSnJ0S2tRaXZxWEVIZnJHNmphUFJPbjl6Q3gzaW1QQUhEWDV1VW5WQ0gzY243NkwzdERiUUdvSk9kNFhINU10czFVb1piaHhqMURuRFBVdDRtb0RmOTZiVjdLbHRYQmxUZDhtY016LTVWRTdmdTVaUGJneEFBelR1TXBab3JRYkR6blg0dmNhSE9ZM0FuNmxwVFlUT3NOQlJYaXlGVk9GeGxxUEpTN2lXb29FVQ?oc=5",
+      "published_at": "2027-01-01T17:03:00+00:00",
+      "published_date_vn": "2027-01-02",
+      "published_time_vn": "00:03",
+      "importance": 2
+    },
+    {
+      "category": "DOANH NGHIỆP",
+      "tag": "",
+      "region": "",
+      "ticker": "",
+      "tickers": [],
+      "exchange": "",
+      "headline_vi": "Gần 2 tỷ USD vốn ngoại đang chờ giải ngân vào chứng khoán Việt Nam",
+      "summary_vi": "Theo ước tính của VNDIRECT, khoảng 90% dòng vốn thụ động liên quan đến việc FTSE Russell nâng hạng thị trường chứng khoán Việt Nam sẽ được giải ngân trong năm 2027.",
+      "source": "CafeF",
+      "source_url": "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn",
+      "published_at": "2027-01-01T17:01:00+00:00",
+      "published_date_vn": "2027-01-02",
+      "published_time_vn": "00:01",
+      "importance": 2
+    }
+  ]
+}
